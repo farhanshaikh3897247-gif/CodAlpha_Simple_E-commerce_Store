@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+
+<header id="site-header"></header>
+
+<main class="auth-container">
+    <form id="register-form" class="auth-card">
+        <h1>Create Account</h1>
+        <p>Join ShopEase today.</p>
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required maxlength="80">
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required maxlength="254">
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Minimum 8 characters" required minlength="8">
+
+        <button class="btn full-btn" type="submit">Create Account</button>
+
+        <p id="auth-message" class="message"></p>
+
+        <p>Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+    </form>
+</main>
+
+<script src="app.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
